@@ -67,7 +67,7 @@ flowchart LR
 | 📚 [**CSM Open-Source Reactor Model Library**](https://github.com/M-PRISM-Colorado-School-of-Mines/CSM-Open-source-Reactor-Model-Library) | Independent, documented OpenMC models. First release: the **IAEA TECDOC-643** generic 10 MW LEU research reactor. Heat-pipe microreactor, lunar FSP, MSRE, pebble-bed HTGR and Radiant Kaleidos directories are reserved for upcoming models. | ![public](https://img.shields.io/badge/public-2ea44f?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-blue?style=flat-square) |
 | 🧮 **tfmines** | Transient Fission Matrix solver with OpenMC integration: builds HDF5 fission-matrix libraries from OpenMC statepoints, solves for k-eff, fission source, and importance with propagated coefficient uncertainties, and computes kinetics parameters (β<sub>eff</sub>, Λ, and Rossi-α) and slow and fast transients with FM-CRd control rods. Two engines that agree to rounding: Python by default, and a C++ engine (OpenMP, optional MPI) that also runs on its own from an XML input. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 | 🧩 **OpenMC-Native-FM-Generation** | Fission-matrix coefficients generated inside OpenMC itself: the cell-born and mesh-born tally filters gain FM coefficient generation with per-cell birth-weight normalization, so the coefficients come straight out of a standard OpenMC run. Built on, and kept in sync with, upstream OpenMC `develop`. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
-| 🔥 **FM-heat-pipe-microreactor** | Fission-matrix work on an OpenMC model of a heat-pipe microreactor, shared with the group by a collaborator (not open source). The plan: a readable, modular rewrite of the model, homogenized versus explicit TRISO comparisons at several control-drum rotations, and fission matrices from fixed-source and criticality runs. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
+| 🔥 **FM-heat-pipe-microreactor** | Fission-matrix work on an OpenMC model of a heat-pipe microreactor, shared with the group by Penn State (not open source). The plan: a readable, modular rewrite of the model, homogenized versus explicit TRISO comparisons at several control-drum rotations, and fission matrices from fixed-source and criticality runs. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 | 🖥️ **slurm-manager** | Small Python library to prepare and submit Slurm jobs on a single-node workstation, built for the group's own compute. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 
 Other work in the lab includes OpenMC models of university research reactors (verified code-to-code against MCNP), TRIGA safety-basis modeling, and autonomy for lunar power systems.
@@ -91,8 +91,8 @@ Other work in the lab includes OpenMC models of university research reactors (ve
 | 🇸🇮 **Jožef Stefan Institute** | 🇮🇹 **Politecnico di Milano** | 🎓 **Virginia Tech** |
 |:---:|:---:|:---:|
 | TRIGA Mark-II experiments and validation → [JSI-Mines-Collaboration](https://github.com/JSI-Mines-Collaboration) | Fuel performance, fusion, and multi-physics → [PoliMI-Mines-Collaboration](https://github.com/PoliMI-Mines-Collaboration) | Origin of the RAPID code system and the fission-matrix lineage |
-| 🇮🇹 **Politecnico di Torino** | 🏛️ **University of Missouri** | |
-| Fission-matrix methods for heat-pipe microreactors | Research-reactor modeling (MURR) | |
+| 🇮🇹 **Politecnico di Torino** | 🏛️ **University of Missouri** | 🎓 **Penn State** |
+| Fission-matrix methods for heat-pipe microreactors | Research-reactor modeling (MURR) | Heat-pipe microreactor modeling |
 
 </div>
 
