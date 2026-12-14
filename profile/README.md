@@ -69,8 +69,9 @@ flowchart LR
 | 🧩 **OpenMC-Native-FM-Generation** | Fission-matrix coefficients generated inside OpenMC itself: the cell-born and mesh-born tally filters gain FM coefficient generation with per-cell birth-weight normalization, so the coefficients come straight out of a standard OpenMC run. Built on, and kept in sync with, upstream OpenMC `develop`. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 | 🔥 **FM-heat-pipe-microreactor** | Fission-matrix work on an OpenMC model of a heat-pipe microreactor, shared with the group by Penn State (not open source). The plan: a readable, modular rewrite of the model, homogenized versus explicit TRISO comparisons at several control-drum rotations, and fission matrices from fixed-source and criticality runs. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 | 🖥️ **slurm-manager** | Small Python library to prepare and submit Slurm jobs on a single-node workstation, built for the group's own compute. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
+| 🌙 **oracle** | **ORACLE** (Oversight & Reactor Autonomy Control for Lunar Environments), toward autonomy for lunar reactors. Its first building block is a thermal model of a cylindrical microreactor body: conduction, convection, and radiation, a time integrator checked against analytic benchmarks, unit tests, and an interactive Streamlit dashboard. Neutronics and control modules are reserved for later work. | ![in development](https://img.shields.io/badge/in_development-f4a261?style=flat-square) |
 
-Other work in the lab includes OpenMC models of university research reactors (verified code-to-code against MCNP), TRIGA safety-basis modeling, and autonomy for lunar power systems.
+Other work in the lab includes OpenMC models of university research reactors (verified code-to-code against MCNP) and TRIGA safety-basis modeling.
 
 ---
 
